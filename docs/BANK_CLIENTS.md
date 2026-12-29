@@ -2,7 +2,7 @@
 
 Adapted from the FinSeries-74K v1.0 bank guide. File paths refer to the [download](https://www.kaggle.com/datasets/ujjwalchowdhury/finseries-74k). The [datasheet](DATASHEET.md) describes selection and [the study guide](../experiments/README.md) gives the evaluation protocol.
 
-The Multimodal Banking Dataset (MBD) registry covers 21,91,076 business clients of one bank. The source includes 94,78,99,612 payments. Weekly panels cover the weeks ending 13 January 2021 through 28 December 2022. App use and dialogue coverage vary. Only a subset of clients has monthly purchase labels.
+The Multimodal Banking Dataset (MBD) registry covers 2,191,076 business clients of one bank. The source includes 947,899,612 payments. Weekly panels cover the weeks ending 13 January 2021 through 28 December 2022. App use and dialogue coverage vary. Only a subset of clients has monthly purchase labels.
 
 The publisher added noise to dates and numerical fields. Its magnitude for transaction amounts is unknown. All estimates of timing effects depend on the [working model of date perturbations](BANK_DATES.md).
 
@@ -20,7 +20,7 @@ The publisher added noise to dates and numerical fields. Its magnitude for trans
 | `mbd_clients_weekly_reserve`   | Weekly payments and turnover of a third set of other business clients                                       | 4,000  | `payments`, `turnover`        | checks only       |
 
 - `payments` is the number of payments in the week. `turnover` is the money in them, in and out together, because the source does not tell the direction.
-- `turnover_cap999` counts a payment for at most 24,89,40,208. It shows the shape of a total and not its size: the cap takes away 74% of the money.
+- `turnover_cap999` counts a payment for at most 248,940,208. It shows the shape of a total and not its size: the cap takes away 74% of the money.
 - Industries, regions and kinds of payments are codes. Amounts are as the source gives them.
 - `mbd_clients_weekly`: The same number of clients was drawn from each of four classes of activity, from 1 to 3 payments a week up to 30 or more. Weeks without payments are real zeros. Each series ends at a random week, 96 to 103 weeks long; an early end does not mean that the client left. By our estimate the moved dates alone cause 68% (most active clients) to 81% (least active) of the weekly movement of turnover, and 27% to 65% of that of payments. With a context of at least 64 weeks every forecast window lies in 2022, so the panel also teaches what happened in these weeks.
 - `mbd_portfolios_weekly`: Portfolios are random combinations from the training pool or from one industry within that pool. The release contains 2,000 portfolios of 10 clients, 2,000 of 30 and 1,998 of 100. Both 300-member designs failed the [similarity screen](../data/mbd_portfolio_kinds.csv). The name of a series gives the number of clients. turnover_cap999 counts each payment up to a cap (`payment_cap` in the manifest) and misses 74% of the money. With a context of at least 64 weeks every forecast window lies in 2022, so the panel also teaches what happened in these weeks.
