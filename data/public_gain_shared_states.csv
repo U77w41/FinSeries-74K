@@ -1,0 +1,13 @@
+part,freq,comparison,groups,distinct_owners,gain_pct,low,high
+test,MS,extra fields vs seasonal rule,9,474,22.884,20.367,25.591
+test,MS,history only vs seasonal rule,9,474,19.457,17.062,22.134
+test,MS,extra fields vs history only,9,474,4.255,3.248,5.4
+test,W-WED,extra fields vs seasonal rule,4,21,26.16,22.145,30.129
+test,W-WED,history only vs seasonal rule,4,21,23.455,19.415,27.63
+test,W-WED,extra fields vs history only,4,21,3.533,1.901,5.068
+val,MS,extra fields vs seasonal rule,9,489,22.156,18.827,25.499
+val,MS,history only vs seasonal rule,9,489,19.302,15.476,23.137
+val,MS,extra fields vs history only,9,489,3.537,1.969,4.867
+val,W-WED,extra fields vs seasonal rule,4,37,19.342,7.737,28.227
+val,W-WED,history only vs seasonal rule,4,37,17.262,5.305,26.458
+val,W-WED,extra fields vs history only,4,37,2.514,1.213,4.027

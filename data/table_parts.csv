@@ -1,0 +1,8 @@
+part,role,panels,series_total,series_train,rows,later_rows,fields
+public_records,train_eval,16,9187,6784,1491620,190626,29
+public_records,train_only,6,568,568,211680,23507,2
+public_records,check,1,153,0,19737,0,0
+bank_clients,train_only,3,46211,46211,4597756,0,102
+bank_clients,optional,1,1519,1519,151091,0,18
+bank_clients,optional_made_up,1,5000,5000,1853660,0,12
+bank_clients,check,3,18091,0,1863373,0,198

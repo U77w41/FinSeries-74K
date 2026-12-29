@@ -1,0 +1,54 @@
+{
+  "python": "3.13.16",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "device": "cuda",
+  "fast_smoke": false,
+  "run_final_eval": true,
+  "run_name": "benchmark_results",
+  "chronos_model": "amazon/chronos-bolt-small",
+  "budgets": {
+    "public_lgbm_rows": 220000,
+    "bank_lgbm_rows": 320000,
+    "lgbm_estimators": 450,
+    "transformer_steps": 1200,
+    "bank_client_cap": null,
+    "validation_windows_per_task": null,
+    "label_train_cap": 350000,
+    "label_check_cap": 120000,
+    "label_final_cap": 120000
+  },
+  "enforce_strict_cutoff": true,
+  "seed": 20261226,
+  "manifest_sha256": "36bbf3e450b3e1c8b4658a7b990657f4220ab9e0fee6c7050b1bae83d00ffa1f",
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "lightgbm": "4.6.0",
+    "torch": "2.11.0+cu130",
+    "chronos-forecasting": "3.0.0",
+    "transformers": "5.20.2",
+    "statsforecast": "2.1.1",
+    "scikit-learn": "1.6.1",
+    "gpu_name": "Tesla T4"
+  },
+  "optional_enabled": {
+    "statsforecast": true,
+    "chronos": true,
+    "lightgbm": true,
+    "sklearn": true,
+    "torch": true,
+    "patch_transformer": true,
+    "training_mix_ablation": true,
+    "multimodal_labels": true
+  },
+  "chronos_status": {
+    "load": "loaded",
+    "public_val": "complete",
+    "bank_check": "complete",
+    "public_test": "complete",
+    "public_later": "complete",
+    "public_check": "complete",
+    "bank_final": "complete"
+  }
+}

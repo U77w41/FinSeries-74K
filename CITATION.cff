@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite FinSeries-74K when using the dataset or its benchmark."
+type: dataset
+title: "FinSeries-74K: 74,210 Financial Time Series from Public Records and Business Banking"
+authors:
+  - family-names: "Chowdhury"
+    given-names: "Ujjwal"
+version: "1.0"
+date-released: "2026-12-27"
+url: "https://www.kaggle.com/datasets/ujjwalchowdhury/finseries-74k"
+repository-code: "https://github.com/U77w41/FinSeries-74K"
+keywords:
+  - financial time series
+  - forecasting
+  - probabilistic forecasting
+  - business banking
+  - public finance

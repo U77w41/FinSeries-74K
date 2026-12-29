@@ -1,0 +1,13 @@
+design,channel,weeks,clients,loss_own_past_deciles,loss_history_model,gain_pct,low,high
+half_matched,payments,1-4,7049,0.51944,0.46844,9.81917,9.08693,10.54176
+half_matched,payments,5-32,7049,0.58198,0.5534,4.91082,4.36271,5.48356
+half_matched,turnover,1-4,7049,0.42242,0.40393,4.37808,3.92344,4.88075
+half_matched,turnover,5-32,7049,0.46216,0.44929,2.78326,2.47565,3.11642
+half_screen64,payments,1-4,7049,0.51944,0.47306,8.93,8.21893,9.67923
+half_screen64,payments,5-32,7049,0.58198,0.56054,3.68309,3.09565,4.25538
+half_screen64,turnover,1-4,7049,0.42242,0.40639,3.79451,3.28691,4.28462
+half_screen64,turnover,5-32,7049,0.46216,0.45329,1.9177,1.57466,2.26306
+half_screen64 minus half_matched,payments,1-4,7049,,,-0.88917,-1.07773,-0.71337
+half_screen64 minus half_matched,payments,5-32,7049,,,-1.22774,-1.41829,-1.0567
+half_screen64 minus half_matched,turnover,1-4,7049,,,-0.58357,-0.76076,-0.41995
+half_screen64 minus half_matched,turnover,5-32,7049,,,-0.86556,-1.013,-0.71462

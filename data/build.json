@@ -1,0 +1,193 @@
+{
+  "dataset_name": "Money Follows My Brother",
+  "dataset_version": "1.0",
+  "seeds": {
+    "public_records": 20260203,
+    "bank_draws": 20261223,
+    "bank_sample": 20261222
+  },
+  "mbd_revisions": {
+    "mbd_mini": "4b0d5b4c0b014e02af6c2e6b7b27851e6fb0d5c3",
+    "mbd": "7c1642ca66eb460b0a2097e63afbed2eece739fa"
+  },
+  "totals": {
+    "panels": 25,
+    "check_panels": 4,
+    "optional_panels": 2,
+    "series": 74210,
+    "rows": 8184166,
+    "later_rows": 214133,
+    "optional_series": 6519,
+    "optional_rows": 2004751,
+    "train_series": 53563,
+    "fields": 133,
+    "public_owners": 6404,
+    "bank_clients_with_a_series": 58091,
+    "bank_clients_in_all": 2191076
+  },
+  "freq_specs": {
+    "W-WED": {
+      "context": 256,
+      "horizon": 32,
+      "min_short": 64,
+      "eval_tail": 64,
+      "val_stride": 16
+    },
+    "MS": {
+      "context": 128,
+      "horizon": 32,
+      "min_short": 64,
+      "eval_tail": 32,
+      "val_stride": 8
+    }
+  },
+  "field_rule": {
+    "least_gain": 0.002,
+    "level": 0.05,
+    "steps_ahead": {
+      "MS": [
+        1,
+        6
+      ],
+      "W-WED": [
+        1,
+        8
+      ]
+    },
+    "fields_tested": 165,
+    "shifted_fields_that_pass": 9
+  },
+  "payment_cap": 248940208.0,
+  "client_payment_cap": 29955216.0,
+  "date_estimate": {
+    "weekend_ratio": 1.0308310632827722,
+    "lag_41": -0.4828587399091812,
+    "lag_other_most_negative": -0.19798016378627384,
+    "best_width": 20,
+    "best_r2": 0.7144150724390069,
+    "next_r2": 0.6626846622858846,
+    "saturday": -0.1929919455533473,
+    "sunday": 0.04195071562441388,
+    "holiday": 0.35827524964684077,
+    "quiet_two_weekdays": 0.27245760226199484,
+    "quiet_expected_one_by_one": 0.2829268292682928,
+    "quiet_expected_together": 0.0,
+    "right_day": 0.024390243902439025,
+    "right_week": 0.17073170731707318,
+    "right_month": 0.6632141663882393,
+    "right_quarter": 0.8877380554627464,
+    "already_1": 0.4146341463414634,
+    "already_2": 0.24390243902439024,
+    "already_3": 0.07317073170731707,
+    "already_4": 0.0,
+    "noise": {
+      "1 to 3": {
+        "payments": 0.6512144199565224,
+        "turnover": 0.8095025057032127
+      },
+      "3 to 10": {
+        "payments": 0.6111346895577092,
+        "turnover": 0.7970260982392798
+      },
+      "10 to 30": {
+        "payments": 0.46584586360328384,
+        "turnover": 0.7527272042816133
+      },
+      "30 or more": {
+        "payments": 0.27259038882808295,
+        "turnover": 0.6765041181913124
+      }
+    },
+    "calendar": {
+      "season and month end": {
+        "payments_2022": 0.127746869367237,
+        "payments_2021": 0.09674778229672287,
+        "turnover_2022": 0.02980990332940381,
+        "turnover_2021": -0.27187343994305024
+      },
+      "working days, not blurred": {
+        "payments_2022": 0.015306734866336713,
+        "payments_2021": 0.06242055502028543,
+        "turnover_2022": -0.0857241514978615,
+        "turnover_2021": -0.5358731936401253
+      },
+      "working days, blurred": {
+        "payments_2022": 0.3984375055959759,
+        "payments_2021": 0.5463256456172965,
+        "turnover_2022": -0.1437261833392025,
+        "turnover_2021": -0.27981081280602726
+      },
+      "working days and December, blurred": {
+        "payments_2022": 0.420783130098506,
+        "payments_2021": 0.6061343725849921,
+        "turnover_2022": -0.12840767366250483,
+        "turnover_2021": -0.21895257056303263
+      }
+    }
+  },
+  "same_money": {
+    "texas_bars": [
+      "texas_venues_monthly",
+      "texas_owners_monthly",
+      "texas_county_bars_monthly"
+    ],
+    "texas_sales_tax": [
+      "texas_city_tax_monthly",
+      "texas_county_tax_monthly",
+      "texas_district_tax_monthly"
+    ],
+    "delaware_payments": [
+      "delaware_entities_weekly",
+      "delaware_entities_monthly",
+      "delaware_divisions_weekly",
+      "delaware_card_categories_weekly"
+    ],
+    "los_angeles_payments": [
+      "los_angeles_departments_weekly"
+    ],
+    "us_unemployment": [
+      "us_unemployment_accounts_weekly",
+      "us_unemployment_balances_monthly"
+    ],
+    "us_7a_loans": [
+      "sba_7a_states_weekly",
+      "sba_state_sectors_monthly"
+    ],
+    "us_504_loans": [
+      "sba_504_states_monthly"
+    ],
+    "us_7a_losses": [
+      "sba_credit_events_monthly",
+      "sba_credit_rates_monthly"
+    ],
+    "canada_banks": [
+      "canada_banks_monthly",
+      "canada_banks_detail_monthly"
+    ],
+    "australia_banks": [
+      "australia_banks_monthly",
+      "australia_banks_detail_monthly"
+    ],
+    "taiwan_cards": [
+      "taiwan_cards_monthly"
+    ],
+    "bank_clients": [
+      "mbd_clients_weekly",
+      "mbd_clients_weekly_check",
+      "mbd_clients_weekly_final",
+      "mbd_clients_weekly_reserve",
+      "mbd_portfolios_weekly",
+      "mbd_groups_weekly",
+      "mbd_groups_extra_weekly",
+      "mbd_synthetic_clients_weekly"
+    ]
+  },
+  "tables": {
+    "all_clients/clients.parquet": 2191076,
+    "all_clients/payments_weekly.parquet": 88583966,
+    "all_clients/app_use_weekly.parquet": 47857279,
+    "all_clients/dialogues_weekly.parquet": 4081818,
+    "all_clients/purchases_monthly.parquet": 12000000
+  },
+  "manifest_sha256": "36bbf3e450b3e1c8b4658a7b990657f4220ab9e0fee6c7050b1bae83d00ffa1f"
+}

@@ -1,0 +1,114 @@
+panel,reason,series
+texas_venues_monthly,more_venues_than_the_limit_per_owner,485
+texas_venues_monthly,fewer_than_90_monthly_figures,34580
+texas_venues_monthly,too_short,1840
+texas_venues_monthly,long_outage,9
+texas_venues_monthly,low_activity,270
+texas_venues_monthly,too_small,186
+texas_venues_monthly,no_pre_cutoff_data,8
+texas_venues_monthly,train_too_short,1498
+texas_venues_monthly,held_out_owner_without_window,1218
+texas_owners_monthly,too_short,140
+texas_owners_monthly,long_outage,2
+texas_owners_monthly,low_activity,3
+texas_owners_monthly,no_pre_cutoff_data,1
+texas_owners_monthly,train_too_short,22
+texas_owners_monthly,held_out_owner_without_window,16
+texas_city_tax_monthly,too_short,25
+texas_city_tax_monthly,long_outage,1
+texas_city_tax_monthly,too_small,123
+texas_city_tax_monthly,low_activity,2
+texas_city_tax_monthly,held_out_owner_without_window,4
+texas_city_tax_monthly,train_too_short,7
+texas_county_tax_monthly,too_short,3
+texas_county_tax_monthly,long_outage,1
+texas_county_tax_monthly,train_too_short,1
+texas_district_tax_monthly,too_short,296
+texas_district_tax_monthly,long_outage,1
+texas_district_tax_monthly,too_small,15
+texas_district_tax_monthly,low_activity,5
+texas_district_tax_monthly,near_copy,3
+texas_district_tax_monthly,train_too_short,67
+delaware_entities_weekly,too_short,5
+delaware_entities_weekly,spike_hazard:card_usd,1
+delaware_entities_weekly,low_activity:card_usd,17
+delaware_entities_weekly,low_activity:vendor_usd,6
+delaware_entities_monthly,too_short,15
+delaware_entities_monthly,low_activity:payroll_usd,7
+delaware_entities_monthly,train_too_short,1
+delaware_entities_monthly,held_out_owner_without_window,1
+delaware_divisions_weekly,too_short,25
+delaware_divisions_weekly,low_activity:vendor_usd,77
+delaware_divisions_weekly,no_pre_cutoff_data,1
+delaware_card_categories_weekly,too_short,5
+delaware_card_categories_weekly,low_activity:card_usd,162
+los_angeles_departments_weekly,too_short,1
+los_angeles_departments_weekly,low_activity:paid_usd,8
+los_angeles_departments_weekly,held_out_owner_without_window,2
+us_unemployment_accounts_weekly,low_activity:withdrawals_usd,1
+sba_7a_states_weekly,low_activity:loans,2
+sba_504_states_monthly,low_activity:loans,9
+sba_504_states_monthly,held_out_owner_without_window,1
+sba_state_sectors_monthly,too_short,35
+sba_state_sectors_monthly,low_activity:loans,569
+sba_state_sectors_monthly,held_out_owner_without_window,5
+sba_credit_events_monthly,low_activity:charged_off_loans,9
+sba_credit_rates_monthly,long_outage,1
+sba_credit_rates_monthly,low_activity:losses_per_1000,8
+canada_banks_monthly,too_short,14
+canada_banks_monthly,low_activity:loans_cad_k,9
+canada_banks_monthly,low_activity:deposits_cad_k,2
+canada_banks_monthly,held_out_owner_without_window,3
+canada_banks_monthly,train_too_short,4
+canada_banks_detail_monthly,too_short,17
+canada_banks_detail_monthly,low_activity:business_loans_cad_k,6
+canada_banks_detail_monthly,low_activity:household_loans_cad_k,2
+canada_banks_detail_monthly,low_activity:securities_cad_k,19
+canada_banks_detail_monthly,low_activity:demand_deposits_cad_k,1
+canada_banks_detail_monthly,low_activity:term_deposits_cad_k,1
+canada_banks_detail_monthly,train_too_short,3
+canada_banks_detail_monthly,held_out_owner_without_window,2
+australia_banks_monthly,too_short,3
+australia_banks_monthly,low_activity:loans_aud_m,1
+australia_banks_monthly,low_activity:deposits_aud_m,2
+australia_banks_monthly,held_out_owner_without_window,10
+australia_banks_monthly,train_too_short,4
+australia_banks_detail_monthly,too_short,63
+australia_banks_detail_monthly,low_activity:housing_aud_m,34
+australia_banks_detail_monthly,held_out_owner_without_window,6
+taiwan_cards_monthly,too_short,1
+texas_county_tax_monthly,copy_of_a_series_in_another_panel,1
+texas_district_tax_monthly,copy_of_a_series_in_another_panel,9
+mbd_clients_weekly,fewer than 1 payment a week,1089727
+mbd_clients_weekly,no payment in the first 4 weeks,33399
+mbd_clients_weekly,no payment in weeks 53 to 64,8437
+mbd_clients_weekly,"suitable, but not drawn",476257
+mbd_clients_weekly_check,fewer than 1 payment a week,52520
+mbd_clients_weekly_check,no payment in the first 4 weeks,558
+mbd_clients_weekly_check,no payment in weeks 21 to 32,100
+mbd_clients_weekly_check,"suitable, but not drawn",11553
+mbd_clients_weekly_final,fewer than 1 payment a week,52012
+mbd_clients_weekly_final,no payment in the first 4 weeks,612
+mbd_clients_weekly_final,no payment in weeks 21 to 32,112
+mbd_clients_weekly_final,"suitable, but not drawn",11702
+mbd_clients_weekly_reserve,fewer than 1 payment a week,182849
+mbd_clients_weekly_reserve,no payment in the first 4 weeks,6501
+mbd_clients_weekly_reserve,no payment in weeks 21 to 32,290
+mbd_clients_weekly_reserve,"suitable, but not drawn",206356
+mbd_portfolios_weekly,portfolios of this kind and size correlate at 0.7 or more,2000
+mbd_groups_weekly,fewer than 300 payments a week,157
+mbd_groups_weekly,missing code,55
+mbd_groups_weekly,a week without payments,1
+mbd_groups_weekly,fewer than 2000 payments a week,4088
+mbd_groups_weekly,more than half of the payments of one of its codes,22
+mbd_groups_weekly,"suitable, but not drawn: offered to mbd_groups_extra_weekly",259
+mbd_groups_extra_weekly,fewer than 300 payments a week,22
+mbd_groups_extra_weekly,missing code,196
+mbd_groups_extra_weekly,fewer than 2000 payments a week,9702
+mbd_groups_extra_weekly,more than half of the payments of one of its codes,14
+mbd_groups_weekly,near copy of another series,1
+mbd_portfolios_weekly,near copy of another series,2
+mbd_groups_extra_weekly,near copy of another series,2
+mbd_synthetic_clients_weekly,stops within 260 weeks,2933
+mbd_synthetic_clients_weekly,too few payments in the first 64 weeks,523
+mbd_synthetic_clients_weekly,"suitable, but not needed",6544

@@ -1,0 +1,19 @@
+{
+  "locked_before_final_eval": true,
+  "fast_smoke": false,
+  "run_final_eval": true,
+  "chronos_status": {
+    "load": "loaded",
+    "public_val": "complete",
+    "bank_check": "complete"
+  },
+  "public_val_best_monthly_sql": "lgbm_with_exog",
+  "public_val_best_weekly_sql": "lgbm_with_exog",
+  "bank_check_other_weeks_best_payments": "lgbm_bank_cal",
+  "bank_check_other_weeks_best_turnover": "lgbm_bank_cal_breakdowns",
+  "fallbacks_val": {
+    "auto_ets": 0,
+    "auto_theta": 0,
+    "auto_arima": 0
+  }
+}

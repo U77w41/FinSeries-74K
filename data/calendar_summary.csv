@@ -1,0 +1,8 @@
+part,freq,panels,one_origin_panels,windows,series,scheduled,unique_targets,distinct_origins,repeated_share
+check,MS,1,0,306,153,9792,6120,2,0.375
+later,MS,15,15,1952,1952,62464,62464,4,0.0
+later,W-WED,6,0,980,333,31360,21008,12,0.33010204081632655
+test,MS,12,12,811,811,25952,25952,4,0.0
+test,W-WED,4,0,87,29,2784,1856,12,0.33333333333333337
+val,MS,12,12,843,843,26976,26976,4,0.0
+val,W-WED,4,0,168,56,5376,3584,12,0.33333333333333337

@@ -1,0 +1,16 @@
+finding,count
+rows dropped because the client or the time is missing,0
+clients with events in more than one fold,0
+clients with events in a fold other than the one in client_split,0
+clients with events but not in client_split,1191076
+clients in client_split without any event,4846
+clients whose events of one kind come from more than one published file,0
+published files that were not read,0
+published columns of the event files that this notebook does not know,0
+dialogues without the 768 numbers,0
+"clients with events, minus the number in the paper",0
+"trx rows, minus the number in the paper",0
+"geo rows, minus the number in the paper",0
+"dialog rows, minus the number in the paper",0
+clients of MBD-mini that are not in the full set,0
+clients whose fold differs between MBD-mini and the full set,80268

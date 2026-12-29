@@ -1,0 +1,258 @@
+{
+  "bank_activity_rules.csv": {
+    "sha256": "01944e42ab7d9635859a5dc2160e5cee9bd76df9c008b8927a9714800c6fe00d",
+    "source": "refit/bank_activity_rules.csv"
+  },
+  "bank_check_bands.csv": {
+    "sha256": "80cb45b359c316a241587277f78735249235c1a1fe9f5e1dcb9c984eeb1199ad",
+    "source": "benchmark/bank_check_bands.csv"
+  },
+  "bank_check_same_weeks_short.csv": {
+    "sha256": "f79df972b828e43effee73965b8c39cb0430c5ce4e05ea01189e33ea35ddc432",
+    "source": "followups/bank_check_same_weeks_short.csv"
+  },
+  "bank_check_subhorizons.csv": {
+    "sha256": "c160a48491d13d492204246be597952696202749d8c6fbee766fbe08a013d351",
+    "source": "followups/bank_check_subhorizons.csv"
+  },
+  "bank_check_summary.csv": {
+    "sha256": "844a5fe402a79a1b04b15cbca827dce778c92e57777b7a6d199bbc821155067b",
+    "source": "benchmark/bank_check_summary.csv"
+  },
+  "bank_check_survival_and_metrics.csv": {
+    "sha256": "57f0d05230675befcc0d52d391df848512ec77bf9f425bbfe7d34804572d2c98",
+    "source": "followups/bank_check_survival_and_metrics.csv"
+  },
+  "bank_final_bands.csv": {
+    "sha256": "05bfd6294673f65e4cb72eaa8d1c66a571fe3918752e2544c5fb5b3d799a3d36",
+    "source": "benchmark/bank_final_bands.csv"
+  },
+  "bank_final_summary.csv": {
+    "sha256": "570dd348451caab20247cdd1a7846b0a4286dfbfa93b5ab6a0b583d1096a21ab",
+    "source": "benchmark/bank_final_summary.csv"
+  },
+  "bank_forward_test.csv": {
+    "sha256": "8f7121e74a2b9893d8e30485c38028032eeb840c0d6fa630cc52b38e024ca900",
+    "source": "refit/bank_forward_test.csv"
+  },
+  "bank_matched_history.csv": {
+    "sha256": "7eafc15e2c3eac6e4c13cee2514a6b29c36ce943253e038b29c81b2fbe56cb3d",
+    "source": "temporal/bank_matched_history.csv"
+  },
+  "build.json": {
+    "sha256": "3666daa89091c677fcd7bee6bce6c92bf0d04156ee4372cf1a37e089128b8ef7",
+    "source": "build/manifest.json (selected keys and all_clients row counts)"
+  },
+  "calendar_field_lags.csv": {
+    "sha256": "986df5fe345e7828aee36312f7c7b37d1a038aec7c2a2f0eef5f58c508b7e70e",
+    "source": "audit/calendar_field_lags.csv"
+  },
+  "calendar_summary.csv": {
+    "sha256": "249a7bda18b5aa856d65daf0e2fcd9f55716f907f8471de7a90a85d0b8483004",
+    "source": "temporal/calendar_summary.csv"
+  },
+  "cap_sensitivity.csv": {
+    "sha256": "6eb3d9625f2f2f863885ad36c7e1e0023f9cdf834fee95c0d745262bd4f764dd",
+    "source": "methods/cap_sensitivity.csv"
+  },
+  "context_lengths.csv": {
+    "sha256": "903b77fa7b54a1ec1ce066d32c755ef909087139867ce59a233d0d86f2cbaece",
+    "source": "methods/context_lengths.csv"
+  },
+  "date_shift_centering.csv": {
+    "sha256": "bdbfd7582397aacabc0a8a18fe9c42ef8e95e60f3b6f03240e8df2bb84e049cc",
+    "source": "followups/date_shift_centering.csv"
+  },
+  "date_shift_kernels.csv": {
+    "sha256": "f7a135c514cc183976099ac2de78c1cfa3edefdfa28421c69e23d4a1a426438c",
+    "source": "followups/date_shift_kernels.csv"
+  },
+  "date_shift_kernels_best.csv": {
+    "sha256": "2cab24d2ab372ec6acbac75ca75718727df05f13a4bdadfe9db8630de69f4e35",
+    "source": "followups/date_shift_kernels_best.csv"
+  },
+  "dates_already_happened.csv": {
+    "sha256": "d8355c118d7b0ea502eba6212f415c4498efcdb9b6412bc8545e0aac670a7a45",
+    "source": "build/evidence/dates_already_happened.csv"
+  },
+  "dates_lag_correlation.csv": {
+    "sha256": "0dfb1ee66900bc3e747a711df1254ab2b922e7bc72ba27e04113c2a73cdabd58",
+    "source": "build/evidence/dates_lag_correlation.csv"
+  },
+  "delaware_payroll_specs.csv": {
+    "sha256": "fca51362862d310a81b8e338056a0fc5dab7115c1895b40b2e3c42ab6ff16431",
+    "source": "audit/delaware_payroll_specs.csv"
+  },
+  "dialogue_topics.csv": {
+    "sha256": "eda489c82e0ee3122c14ae6716a7303f84a923c6b3f6e009536f3176fab99b34",
+    "source": "build/evidence/dialogue_topics.csv"
+  },
+  "environment.json": {
+    "sha256": "846eccdb8e4aed0f22133cf3f0bc9ac3ca0194e0af91d25f0739071a13d647de",
+    "source": "benchmark/environment.json"
+  },
+  "example_series.json": {
+    "sha256": "50c872e0c103edc508f9a859be7e4a74a5a4fca2c8b224a8ed3135bbcdbef4e3",
+    "source": "build/panels (six training series, picked by the rule in the file)"
+  },
+  "excluded_by_reason.csv": {
+    "sha256": "29180eae1987b574229421861be8f636deccad115be486254b99837bd0ec5c74",
+    "source": "build/evidence/excluded_by_reason.csv"
+  },
+  "fallback_counts.json": {
+    "sha256": "9e035312cae5d27672115cdf9b3ba6a52ff2bf6313bde510d5bfec7fddc697cf",
+    "source": "benchmark/fallback_counts.json"
+  },
+  "field_tests.csv": {
+    "sha256": "f968c4f94fd16de827efe3912b6c56be408c000e04279222375de8820951dff7",
+    "source": "build/evidence/field_tests.csv"
+  },
+  "historical_by_panel.csv": {
+    "sha256": "5d9156802e3d8576341c33aa06ac78fb641a96cc63760aa7fb9bb3ac8925eb45",
+    "source": "temporal/historical_by_panel.csv"
+  },
+  "independent_series.csv": {
+    "sha256": "6f16ff5934d3d75c2c80c801d5f28d7630a27c99b23a211e001a3070d71c3cd5",
+    "source": "build/evidence/independent_series.csv"
+  },
+  "mbd_class_sizes.csv": {
+    "sha256": "c6b3194e1b33e40a900b86b3919737b408bff5509d71552864c0238c3f244d6a",
+    "source": "build/evidence/mbd_class_sizes.csv"
+  },
+  "mbd_findings.csv": {
+    "sha256": "83722704afc21fd094836ff8d4fc0226cccec9b00772b797d35eeb1d64cd368b",
+    "source": "build/evidence/mbd_findings.csv"
+  },
+  "mbd_labels_check.csv": {
+    "sha256": "a7e74f6745097d93a5175a3202b9420bfd7ad21cbc1a3a66b5bb3a4517b07f26",
+    "source": "benchmark/mbd_labels_check.csv"
+  },
+  "mbd_labels_final.csv": {
+    "sha256": "8501e22fb0cb37af004bdf969f546c4a02af3ed64685b685224cadd6f5bdddaf",
+    "source": "benchmark/mbd_labels_final.csv"
+  },
+  "mbd_portfolio_kinds.csv": {
+    "sha256": "fc3bfc8031161bd3830b77b0620bc38a54e1c5fdf3cfab4e2d10bf08e4ffe835",
+    "source": "build/evidence/mbd_portfolio_kinds.csv"
+  },
+  "mbd_stock.csv": {
+    "sha256": "fafde116375553573dbdf1db4a6ab874927a4ee8457f5931f7c29d935558cd72",
+    "source": "build/evidence/mbd_stock.csv"
+  },
+  "monthly_calendar_by_date_specs.csv": {
+    "sha256": "005ce6c8d45b9a040cbf19ab1b81226d6ef8343ede089b91f6cf0f8afc48b240",
+    "source": "followups/monthly_calendar_by_date_specs.csv"
+  },
+  "monthly_direction_changes_specs.csv": {
+    "sha256": "4733404f1e0168eceb6d9375b533e61cae1da0cd7324a441f603203dffe650c4",
+    "source": "followups/monthly_direction_changes_specs.csv"
+  },
+  "monthly_field_stability.csv": {
+    "sha256": "1f20d4c6473b7abf569cae67f6e6ac1b23014a8dbb2760e548a935893ebbf0d5",
+    "source": "temporal/monthly_field_stability.csv"
+  },
+  "monthly_field_stability_specs.csv": {
+    "sha256": "1e2bdc87b8734068473f72c7b7634303008e6d20318917025ad0da608c52596d",
+    "source": "followups/monthly_field_stability_specs.csv"
+  },
+  "paired_field_tests.csv": {
+    "sha256": "e4ccc6e0012cb8dc512090b03fedb44a280cc48dc05d19a8b66e027c461d658b",
+    "source": "methods/paired_field_tests.csv"
+  },
+  "panel_inventory.csv": {
+    "sha256": "5df45fd0a5a7bc6120b7c224ea4b3a9d92614d56705b53a2fe5650f5e7adaa50",
+    "source": "build/panel_inventory.csv"
+  },
+  "public_final_by_channel.csv": {
+    "sha256": "21ad01d2f09a6ded5d7e0723c5f6a150c103067d3b69da5eaf790f7aa5a903da",
+    "source": "benchmark/public_final_by_channel.csv"
+  },
+  "public_final_summary.csv": {
+    "sha256": "1e53812f88e710e095e0c5c2fe4b0fa17491c4523a08da762f96a71058a7a1d9",
+    "source": "benchmark/public_final_summary.csv"
+  },
+  "public_gain_by_group.csv": {
+    "sha256": "e76a910ad38ca3195a58be35bd2010634af1701f71a1d7ea963a710bf321a76d",
+    "source": "refit/public_gain_by_group.csv"
+  },
+  "public_gain_by_seed.csv": {
+    "sha256": "09bd4c94a5611ddf1ae21b0d4f436be14fd5bbd8d28ce94a6ec3ca2d4671f895",
+    "source": "refit/public_gain_by_seed.csv"
+  },
+  "public_gain_intervals.csv": {
+    "sha256": "04ca194343419f95fe911cd4027dea6c12cc6642edead50c2e0fcc7ae00da6c0",
+    "source": "refit/public_gain_intervals.csv"
+  },
+  "public_gain_shared_states.csv": {
+    "sha256": "1ade17c1433fe8d7790fba070f4ab500f3aa1e03eb6f189f95c960e6c7d06050",
+    "source": "refit/public_gain_shared_states.csv"
+  },
+  "public_horizon_by_family.csv": {
+    "sha256": "5bb01b7e34536a49b6be4c266cb7032297062a4cc155b403485373a23764106b",
+    "source": "temporal/public_horizon_by_family.csv"
+  },
+  "public_horizon_summary.csv": {
+    "sha256": "144c914b2c1f17766e052802122c7a4f2188055068fd6beb2694f8cd64d42ca3",
+    "source": "temporal/public_horizon_summary.csv"
+  },
+  "public_scale_sensitivity.csv": {
+    "sha256": "32f70063cbefbdfe2b841c6a797cb609f7f8941e38fe16838822f316e1b08411",
+    "source": "followups/public_scale_sensitivity.csv"
+  },
+  "public_scale_sensitivity_groups.csv": {
+    "sha256": "281ec96a7adeaa4d58f1bce04f42e6b5aaac1b503150cd893dd8b6ffdef0b851",
+    "source": "followups/public_scale_sensitivity_groups.csv"
+  },
+  "public_val_summary.csv": {
+    "sha256": "20eba37ba706e27f28a84bdfbd478c96e18400f34e6b952294a2c6c5124490e1",
+    "source": "benchmark/public_val_summary.csv"
+  },
+  "public_weighting.csv": {
+    "sha256": "698ac67f59d4348c3573ad7179699dffe8e680480a6d945283995367f0aa7edf",
+    "source": "temporal/public_weighting.csv"
+  },
+  "reference_public.csv": {
+    "sha256": "749dc43d75f368b9329a2f6cee027b8a878e2bf70aff25a0e7e33822a9256afd",
+    "source": "temporal/reference_public.csv"
+  },
+  "selection_log.json": {
+    "sha256": "45acae8601882f05797dc5ffaaa02be1cd3f60459f9ab5f954fc55824568e7f3",
+    "source": "benchmark/selection_log.json"
+  },
+  "shifted_controls.csv": {
+    "sha256": "d1c499cb61a69652132cb926d2565ceeef69c50b5b284a0f84fd59d5262932cb",
+    "source": "methods/shifted_controls.csv"
+  },
+  "source_sensitivity.csv": {
+    "sha256": "7b795d685fcfb23b91e1f44dad56a09031fb8609f5ed4d0107c58faa28eab28a",
+    "source": "temporal/source_sensitivity.csv"
+  },
+  "structure_associations.csv": {
+    "sha256": "a738eb4b6aca125bd23f479dd0fafd9f815d04105d94cee6e321ad75a9d9e0eb",
+    "source": "temporal/structure_associations.csv"
+  },
+  "study.json": {
+    "sha256": "258b9c0491b7dd00f852404f8070bdf0a379b8fee7a2e7a27c6d7793e89ecdd8",
+    "source": "Study artifact digests and selected keys of build, temporal, and prepublication reports"
+  },
+  "summary.json": {
+    "sha256": "5fa9b720090665377de1e0628e65d42aaa3ef97bc05db18990f6d48b233421ea",
+    "source": "methods/summary.json"
+  },
+  "table_parts.csv": {
+    "sha256": "867a8eaae88dbf3fe169f01dd12a55edc1fbce7032ab44e256e4da3caba3189a",
+    "source": "build/evidence/table_parts.csv"
+  },
+  "training_client_selection.csv": {
+    "sha256": "496d73cb73d7ae6d9ca718adb7f361296aed47b3ed6ddde1201caf8e57387338",
+    "source": "refit/training_client_selection.csv"
+  },
+  "training_structure_vs_test.csv": {
+    "sha256": "b0326c4f763366942d9cb274167bbbfe2b72e2e1d650f30801949b3e8ffde4e2",
+    "source": "temporal/training_structure_vs_test.csv"
+  },
+  "within_split_feature_shift.csv": {
+    "sha256": "a0ed165b5befe29431c6d4b3fc42841058092c7586a50ea8f1360261ebdb29bd",
+    "source": "audit/within_split_feature_shift.csv"
+  }
+}

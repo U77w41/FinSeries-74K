@@ -1,0 +1,10 @@
+panel,field,channel,ahead,copy_gain,copy_low
+texas_city_tax_monthly,growth_gap_12m,tax_paid_usd,6,0.0063861740120625,0.0030622020615213
+texas_county_tax_monthly,state_growth_12m,towns_tax_paid_usd,1,0.0154705764618392,0.000447318762071
+texas_county_tax_monthly,growth_breadth,towns_tax_paid_usd,6,0.0415663863735541,0.0174935358047673
+texas_district_tax_monthly,state_growth_12m,tax_paid_usd,6,0.0234376945126454,0.0026918062093196
+us_unemployment_accounts_weekly,others_deposit_pulse,deposits_usd,8,0.0037879409217649,6.442533475586979e-06
+us_unemployment_balances_monthly,others_withdrawal_pulse,withdrawals_usd,1,0.0121894488603262,0.0004700421922372
+sba_7a_states_weekly,others_growth,loans,8,0.0025948288059773,0.0007372437065222
+sba_credit_events_monthly,repaid_rate_12m,charged_off_usd,1,0.0240135614552718,0.0069201335144085
+sba_credit_events_monthly,young_loss_share,charged_off_usd,1,0.0617628455059759,0.023149884292337

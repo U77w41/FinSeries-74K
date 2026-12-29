@@ -1,0 +1,48 @@
+{
+  "sha256": {
+    "money_follows_my_brother_build_v1.ipynb": "0f11be339291c3600e9842731e5df715d9842be53f63d52694b7b0044dc00cff",
+    "money_follows_my_brother_methods_audit_v1.ipynb": "a1cc1b87c6178f7cb07e96a1076237d34eed3f5edcf873626407b106c1374e15",
+    "methods_results.zip": "05b1f74fa1503d74536540f0c5ad60e308826c7ae5193c897177a181f837d1ee",
+    "money_follows_my_brother_benchmarks_v1.ipynb": "98403fea227c0bd027663889f22b0c2e8bf07bf09886f4a492fd1556fa95807f",
+    "benchmark_results.zip": "de46ca499b1ec1f93846ee8f7b549dfa97a8a7049b2f927971c89a12e2823fc8"
+  },
+  "build": {
+    "notebook": "money_follows_my_brother_build_v1",
+    "smoke": false,
+    "started_utc": "2026-12-26T09:29:48+00:00",
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "duckdb": "1.3.2",
+    "cpus": 4,
+    "memory_gb": 33.7,
+    "minutes": 113.8
+  },
+  "temporal": {
+    "seed": 20260203,
+    "versions": {
+      "python": "3.12.16",
+      "pandas": "2.2.3",
+      "numpy": "2.3.5",
+      "pyarrow": "26.0.1",
+      "matplotlib": "3.11.2"
+    },
+    "bootstrap_replicates": 2000,
+    "rank_reversals": 11
+  },
+  "bank_panel": {
+    "train": {
+      "n_clients": 40000,
+      "labelled_share": 0.46745,
+      "quiet_w53_64_pct": 0.0,
+      "client_cap99_value_removed_pct": 86.48449302676573
+    },
+    "check": {
+      "n_clients": 7049,
+      "labelled_share": 0.43254362320896583,
+      "quiet_w53_64_pct": 2.539367286139878,
+      "client_cap99_value_removed_pct": 72.86248108014439
+    }
+  }
+}

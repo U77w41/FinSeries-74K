@@ -1,0 +1,9 @@
+clients,channel,target_weeks,n,mean_target_on_model_scale,standard_error,without_payment_in_weeks_53_64_pct
+check,payments,33-64,7049,-0.0453,0.0069,2.5394
+training,payments,33-64,40000,0.0445,0.003,0.0
+check,payments,72-103,7049,-0.0125,0.007,
+training,payments,72-103,40000,-0.0111,0.0031,
+check,turnover,33-64,7049,0.0066,0.0051,
+training,turnover,33-64,40000,0.062,0.0024,
+check,turnover,72-103,7049,-0.0272,0.0053,
+training,turnover,72-103,40000,-0.0398,0.0022,

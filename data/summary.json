@@ -1,0 +1,37 @@
+{
+  "build": "2026-12-26T09:29:48+00:00",
+  "reference": {
+    "manifest.json": "36bbf3e450b3e1c8b4658a7b990657f4220ab9e0fee6c7050b1bae83d00ffa1f",
+    "verification.json": "a114a2eaa65bfedf94c4787c2e4acf2ae4ccb3f582f2371dff795355716b5dad",
+    "panel_inventory.csv": "5df45fd0a5a7bc6120b7c224ea4b3a9d92614d56705b53a2fe5650f5e7adaa50",
+    "benchmark.csv": "05be55f6601fdf4544bc4476c1ba11b438efdd2598d7e8a9455b54b34e57543b"
+  },
+  "verified_files": 98,
+  "original_checks": 44,
+  "windows": 5147,
+  "variable_remainder": 459,
+  "public_baseline_rows": 131,
+  "public_mismatches": 0,
+  "bank_baseline_rows": 90,
+  "bank_mismatches": 0,
+  "bank_windows": 9,
+  "train_value_removed": 0.7415602767594518,
+  "cap": 248940208.0,
+  "selected": 31,
+  "passing_controls": 9,
+  "overlapping_controls": 2,
+  "fields_scored": 31,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1"
+  },
+  "evidence_hashes": {
+    "series_owners.csv": "940b462554d2f1ae7b7b873b449cc378bfb4223ee057188c14d10940426d11cc",
+    "evidence/field_tests.csv": "f968c4f94fd16de827efe3912b6c56be408c000e04279222375de8820951dff7",
+    "evidence/mbd_roles.csv": "1ee945b34d98f8ea0d56ee602e5b7e1f926bda8dbad4d5731bd715c908b173e2",
+    "evidence/baseline_public_records.csv": "2ac5237f26cb70c471404b6174cb2faaef8b0e3f4bb8b4477858d83631527e4a",
+    "evidence/baseline_bank_clients.csv": "91d55c3fe8bd61cea114dc43adbcf36b64b0280858f95f5e680a914e3457b78a"
+  }
+}

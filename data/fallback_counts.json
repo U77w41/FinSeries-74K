@@ -1,0 +1,7 @@
+{
+  "fallbacks": {
+    "auto_ets": 0,
+    "auto_theta": 0,
+    "auto_arima": 0
+  }
+}
