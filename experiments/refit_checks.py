@@ -36,7 +36,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 NOTEBOOK = "money_follows_my_brother_benchmarks_v1.ipynb"
 MODEL_SEED, DRAW_SEED, SUBSET_SEED = 20261226, 20261228, 20261229
 
-# First and last target week of each bank design, as positions in the 103 weeks. The forecast starts at position 71.
+# First target week and the week after the last one for each bank design, as positions from 0. The forecast starts at position 71.
 # recorded and half_overlap train on the weeks that are forecast. All other designs stop before them.
 # A name with half_ fits one half of the check clients and scores the other half, then swaps the halves.
 # half_screen64 keeps only fitted clients that pass the activity rules of the training panel over weeks 1-64.
@@ -217,7 +217,7 @@ def public_tables(rng):
     scores = scores.merge(saved("history", "lgbm_no_exog", "history"), on=KEYS, validate="1:1")
     split = pd.read_csv(f"{a.build}/series_owners.csv", usecols=["panel", "split_family"]).drop_duplicates()
     split = split.set_index("panel").split_family
-    student = {2: 4.303, 3: 3.182, 8: 2.306}  # 97.5% points of the t distribution, by degrees of freedom
+    student = {3: 3.182, 8: 2.306}  # 97.5% points of the t distribution, by degrees of freedom
     totals, by_group, shared = [], [], []
     for number, ((part, freq), x) in enumerate(scores.groupby(["part", "freq"])):
         rows = x.groupby(["family", "panel", "owner"], as_index=False)[MODELS].mean()
